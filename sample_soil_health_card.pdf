@@ -1,0 +1,64 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 1513 >>
+stream
+BT /F2 22 Tf 56 738 Td (SOIL HEALTH CARD) Tj ET
+BT /F2 12 Tf 56 710 Td (SAMPLE FOR SOFTWARE TESTING - FICTIONAL VALUES) Tj ET
+BT /F1 10 Tf 56 682 Td (This example is not an official Soil Health Card or laboratory report.) Tj ET
+BT /F1 10 Tf 56 666 Td (Do not use these sample figures for farm decisions.) Tj ET
+BT /F2 12 Tf 56 628 Td (Farmer and field details) Tj ET
+BT /F1 11 Tf 56 606 Td (Farmer Name: Sample Farmer) Tj ET
+BT /F1 11 Tf 56 588 Td (Land Plot No.: DEMO-001) Tj ET
+BT /F1 11 Tf 56 570 Td (Village: Example Village) Tj ET
+BT /F1 11 Tf 56 552 Td (District: Sample District) Tj ET
+BT /F1 11 Tf 56 534 Td (Sample Test Date: 01 January 2025) Tj ET
+BT /F2 12 Tf 56 496 Td (Illustrative soil test values) Tj ET
+BT /F1 11 Tf 56 474 Td (Soil pH: 6.8) Tj ET
+BT /F1 11 Tf 56 456 Td (Electrical Conductivity: 0.25 dS/m) Tj ET
+BT /F1 11 Tf 56 438 Td (Organic Carbon: 0.62 percent) Tj ET
+BT /F1 11 Tf 56 420 Td (Nitrogen: 280 kg/ha) Tj ET
+BT /F1 11 Tf 56 402 Td (Phosphorus: 18 kg/ha) Tj ET
+BT /F1 11 Tf 56 384 Td (Potassium: 220 kg/ha) Tj ET
+BT /F1 11 Tf 56 366 Td (Sulphur: 12 mg/kg) Tj ET
+BT /F1 11 Tf 56 348 Td (Zinc: 0.6 mg/kg) Tj ET
+BT /F1 11 Tf 56 330 Td (Iron: 5.2 mg/kg) Tj ET
+BT /F1 11 Tf 56 312 Td (Boron: 0.45 mg/kg) Tj ET
+BT /F2 11 Tf 56 266 Td (Testing note) Tj ET
+BT /F1 10 Tf 56 246 Td (All names locations and measurements are invented.) Tj ET
+BT /F1 10 Tf 56 230 Td (Use only to check upload and text extraction.) Tj ET
+BT /F1 10 Tf 56 72 Td (CROPSE sample document - fictional test data) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Title (CROPSE Sample Soil Health Card - Fictional Test Data) /Author (CROPSE) >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+0000001961 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R /Info 7 0 R >>
+startxref
+2061
+%%EOF
