@@ -1,0 +1,49 @@
+﻿{
+    "source_key":  "icar_iiss_gfr_2026",
+    "organization":  "ICAR - Indian Institute of Soil Science (ICAR-IISS)",
+    "title":  "District-wise General Fertilizer Recommendations for Major Crops in India",
+    "published":  "2026-06-03",
+    "official_url":  "https://iiss.res.in/downloads/2026/GFR_Rice_Wheat_maize_Sugarcane.pdf",
+    "citation":  "Srivastava S, Haokip IC, Shinogi KC, Das A, Ramteke P, Garnaik S, Mohanty M, Nayak AK (2026). District-wise General Fertilizer Recommendations for Major Crops in India. ICAR-IISS, pp. 1-129.",
+    "transcribed_file":  "datasets/validated/fertilizer/district_gfr_ap_ts_2026.csv",
+    "sha256":  "327720B9BB617880C3CAC1425F9679B114C0F29A2E1D014C4271DECE19BD95AA",
+    "record_count":  95,
+    "geographic_scope":  {
+                             "Andhra Pradesh":  "26 districts",
+                             "Telangana":  "32 districts",
+                             "Tamil Nadu":  "37 districts in the source table"
+                         },
+    "variables":  [
+                      "District rice N, P2O5 and K2O recommendations in kg/ha",
+                      "District kharif maize N, P2O5 and K2O recommendations in kg/ha",
+                      "District rabi maize N, P2O5 and K2O recommendations in kg/ha"
+                  ],
+    "source_basis":  "The publication describes district-wise general recommendations developed using a targeted-yield framework and recent Soil Health Card data and district yield context. These are not measured values for an individual farmer\u0027s plot.",
+    "validation":  {
+                       "district_key_duplicates":  0,
+                       "values_transcribed_from_official_pdf":  true,
+                         "independent_agronomist_spot_check":  "pending",
+                         "Tamil_Nadu_source_district_rows":  37,
+                         "Tamil_Nadu_districts_not_in_source_table":  [
+                             "Chennai"
+                         ]
+                   },
+    "fym_credits":  {
+                        "condition":  "Exactly 5 tonnes/ha FYM, as specified by source",
+                        "Andhra Pradesh rice kg/ha":  {
+                                                          "N":  24,
+                                                          "P2O5":  8,
+                                                          "K2O":  7
+                                                      },
+                        "Telangana maize kg/ha":  {
+                                                      "N":  25,
+                                                      "P2O5":  5,
+                                                      "K2O":  20
+                                                  }
+                    },
+    "limitations":  [
+                        "General district guidance, not a plot-specific soil-test nutrient balance.",
+                        "Does not supply fertilizer product mass, grade, timing or a field application schedule.",
+                        "Public access does not establish an open redistribution or commercial reuse license; confirm terms before redistribution."
+                    ]
+}

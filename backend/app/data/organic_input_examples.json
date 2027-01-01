@@ -1,0 +1,33 @@
+[
+  {
+    "id": "panchagavya",
+    "name": "Panchagavya foliar spray",
+    "category": "plant-growth-support",
+    "ingredients": ["Cow dung: 5 kg", "Cow ghee: 0.5 kg", "Cow urine: 3 L", "Cow milk: 2 L", "Cow curd: 0.5 kg", "Tender coconut water: 3 L", "Toddy: 3 L", "Jaggery: 1 kg", "Ripe bananas: 12"],
+    "preparation": ["Mix dung and ghee and keep for 4 days.", "On day 5, add the remaining ingredients and mix.", "Cover with cloth, ferment for 15 days, stir regularly, then filter before use."],
+    "application": "TNAU gives a 3% foliar dilution. Mix 300 ml preparation with water to make 10 L spray solution. Filter well before spraying.",
+    "caution": "This is a growth-support spray example, not an NPK fertilizer replacement or soil-test-based nutrient dose. Use clean containers and check crop-specific local guidance.",
+    "source": "https://www.agritech.tnau.ac.in/org_farm/orgfarm_panchakavya.html"
+  },
+  {
+    "id": "vermicompost",
+    "name": "Mature vermicompost soil application",
+    "category": "organic-manure",
+    "ingredients": [],
+    "preparation": ["Use fully matured, screened vermicompost from decomposed plant and animal residues. Keep it moist during production and protect it from direct sun and waterlogging."],
+    "application": "A TNAU-hosted soil science reference gives 5 tonnes/ha as a general vermicompost application rate. For an entered field area, 5 tonnes/ha is multiplied by the area in hectares as a rough reference.",
+    "caution": "This general rate is not crop- or district-specific. Check the crop recommendation and the compost batch analysis before application.",
+    "rate_t_ha": 5,
+    "source": "https://agritech.tnau.ac.in/agriculture/pdf/Fundamental%20of%20Soil%20Sci%20by%20ISSS-1.pdf"
+  },
+  {
+    "id": "neem_oil_spray",
+    "name": "Neem oil spray for pest management",
+    "category": "plant-protection",
+    "ingredients": ["Neem oil: 15-30 ml per litre of water", "Emulsifier: 1 ml per litre of water, as TNAU specifies for this spray"],
+    "preparation": ["Mix the emulsifier into the water, add neem oil and stir thoroughly to form an emulsion.", "Prepare only the amount needed and spray immediately before the oil separates."],
+    "application": "Spray in the morning or late afternoon and cover leaf undersides. Follow the product label and local crop advice.",
+    "caution": "Neem oil is shown as a pest-management spray. It is not a fertilizer and should not be mixed into manure as an NPK recipe.",
+    "source": "https://agritech.tnau.ac.in/org_farm/orgfarm_green_manure_neem.html"
+  }
+]
