@@ -1,0 +1,26 @@
+{
+  "paddy": [
+    "Blast",
+    "Bacterial leaf blight",
+    "Brown spot",
+    "Sheath blight"
+  ],
+  "maize": [
+    "Fall armyworm damage",
+    "Northern corn leaf blight",
+    "Common rust",
+    "Stalk rot"
+  ],
+  "groundnut": [
+    "Tikka/early leaf spot",
+    "Late leaf spot",
+    "Rust",
+    "Stem rot"
+  ],
+  "tomato": [
+    "Early blight",
+    "Late blight",
+    "Leaf curl symptoms",
+    "Bacterial spot"
+  ]
+}
